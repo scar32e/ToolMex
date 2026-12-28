@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://scar32e.github.io/ToolMex/sitemap.xml
