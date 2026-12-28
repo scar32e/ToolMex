@@ -1,0 +1,35 @@
+:root{--v:#34c759;--az:#0066cc;--tx:#1d1d1f;--sub:#6e6e73;--g:#f5f5f7;--l:#d2d2d7}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;background:#fff;color:var(--tx);letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.1;letter-spacing:-.025em;font-weight:700}h1{font-size:clamp(2.8rem,9vw,5.5rem);max-width:14ch}h2{font-size:clamp(2rem,5vw,3rem);text-align:center;margin-bottom:32px}h3{font-size:1.35rem;margin:8px 0}
+section,header,footer{padding:88px max(20px,calc(50% - 510px))}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:10px max(20px,calc(50% - 510px));background:#fffc;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid #0001}
+nav a{text-decoration:none;color:inherit;font-size:.9rem}nav .btn{padding:6px 16px;color:#000}
+header{min-height:76svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:24px;background:radial-gradient(ellipse at 50% 110%,#34c75955,transparent 60%),#000;color:#f5f5f7}
+header>*{animation:entra .9s cubic-bezier(.2,.7,.2,1) both}@keyframes entra{from{opacity:0;transform:translateY(16px)}}
+header p{color:#a1a1a6;font-size:1.3rem}
+.negro{background:#000;color:#f5f5f7}.gris{background:var(--g)}footer{background:var(--g);text-align:center;color:var(--sub)}
+.btn,button{display:inline-block;width:fit-content;background:var(--v);color:#000;border:0;border-radius:980px;padding:13px 26px;font:600 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer;transition:transform .2s,filter .2s}
+.btn:hover,button:hover{filter:brightness(1.06)}.btn:active,button:active{transform:scale(.97)}button:disabled{opacity:.5}
+.rej{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.item{background:#fff;color:var(--tx);border-radius:22px;padding:28px;border:1px solid #0000000f;box-shadow:0 8px 30px #0000000d;margin-bottom:12px}
+#paq .item{background:var(--g);box-shadow:none;border:0;display:flex;flex-direction:column;gap:10px;text-align:center;align-items:center}
+#paq p{color:var(--sub)}#paq .precio{font-size:2.6rem;font-weight:700;color:var(--tx);margin-top:auto}
+img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+form{display:grid;gap:16px;max-width:620px;margin:auto}
+fieldset{border:0;background:#fff;border-radius:22px;padding:24px;display:grid;gap:14px;box-shadow:0 2px 14px #0000000a;min-width:0}
+legend{float:left;width:100%;font-weight:700;font-size:1.25rem}legend+*{clear:both}
+label{display:grid;gap:6px;font-size:.9rem;font-weight:600;color:var(--sub)}
+input,select,textarea{font:inherit;width:100%;padding:13px 16px;border:1px solid var(--l);border-radius:12px;background:#fff;color:var(--tx);transition:box-shadow .2s,border-color .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--az);box-shadow:0 0 0 4px #0071e333}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--v);vertical-align:-4px;margin-right:8px}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.chips button{width:100%;background:#fff;color:var(--tx);border:1px solid var(--l);border-radius:14px;padding:14px 8px}
+.chips button[aria-pressed=true]{border:2px solid var(--v);background:#34c75918}
+.sec{background:var(--g);color:var(--az)}#total{text-align:center;font-size:1.6rem}form>button{width:100%;padding:17px}
+details,#faq,#acerca{max-width:680px;margin-inline:auto}#acerca{text-align:center;font-size:1.5rem;color:var(--sub)}
+details{border-bottom:1px solid var(--l);padding:18px 0}summary{cursor:pointer;font-weight:600}a{color:var(--az)}footer a{display:inline-block;margin:0 12px}
+:focus-visible{outline:3px solid var(--az);outline-offset:2px}.flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:4;box-shadow:0 8px 24px #0003}
+#cita,#login{max-width:620px;margin:auto}#panel>h3{margin-top:40px}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

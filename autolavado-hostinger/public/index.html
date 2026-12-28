@@ -1,0 +1,14 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lavado de autos a domicilio</title>
+<link rel="stylesheet" href="estilo.css">
+<nav><b id="negocio"></b><a href="#paquetes">Paquetes</a><a class="btn" href="#reservar">Reservar</a></nav>
+<header><h1 id="lema"></h1><p id="zona"></p><a class="btn" href="#reservar">Reservar lavado</a></header>
+<section id="paquetes"><h2>Elige tu lavado.</h2><div class="rej" id="paq"></div></section>
+<section class="negro" id="secGal" hidden><h2>Nuestro trabajo</h2><div class="rej" id="gal"></div></section>
+<section class="gris" id="reservar"><h2>Reserva tu lavado</h2>
+<form id="f"><fieldset><legend>1. Tu lavado</legend><select name="paquete" hidden></select><select name="vehiculo" hidden></select><h3 id="total" aria-live="polite"></h3></fieldset><fieldset><legend>2. Día y hora</legend><label>Fecha<input type="date" name="fecha" required></label><select name="hora" hidden><option value="">Primero elige una fecha</option></select></fieldset><fieldset><legend>3. Tus datos</legend><label>Nombre<input name="nombre" required autocomplete="name"></label><label>Teléfono (10 dígitos)<input name="telefono" required type="tel" autocomplete="tel"></label></fieldset><fieldset><legend>4. ¿A dónde vamos?</legend><button type="button" id="gps" class="sec">Compartir mi ubicación (opcional)</button><label>Calle<input name="calle" required ></label><div class="dos"><label>Número<input name="numero" required ></label><label>Colonia<input name="colonia" required ></label></div><label>Municipio<input name="municipio" required ></label><label>Referencias<textarea name="referencias"></textarea></label></fieldset><label style="display:block"><input type="checkbox" name="acepto" required>Acepto que mis datos se usen para atender esta cita.</label><button>Reservar lavado</button><p id="msg" role="status"></p></form>
+<div id="cita" hidden><p id="info"></p><form id="cambio"><label>Nueva fecha<input type="date" name="fecha" required></label><select name="hora" hidden></select><button>Cambiar cita</button><button type="button" id="cancelar" class="sec">Cancelar cita</button></form></div></section>
+<section><h2>Sobre nosotros</h2><p id="acerca"></p></section>
+<section class="gris" id="secOp" hidden><h2>Opiniones de clientes</h2><div class="rej" id="op"></div></section>
+<section><h2>Preguntas frecuentes</h2><div id="faq"></div></section>
+<footer><h2>Contacto</h2><div id="redes"></div></footer><a class="btn flota" id="wa" hidden target="_blank" rel="noopener">WhatsApp</a>
+<script src="app.js"></script></html>

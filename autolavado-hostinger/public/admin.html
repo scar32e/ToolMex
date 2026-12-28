@@ -1,0 +1,7 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Panel</title>
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="estilo.css">
+<section class="gris" style="min-height:100vh"><h2>Panel del propietario</h2><form id="login"><label>Contraseña<input type="password" name="password" required></label><button>Entrar</button></form><p id="msg" role="status"></p>
+<div id="panel" hidden><button id="push">Activar avisos</button> <button id="salir">Salir</button><h3 id="ingresos"></h3>
+<h3>Calendario</h3><input type="month" id="mes"><div id="cal" style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:8px 0"></div>
+<h3>Reservaciones y clientes</h3><input id="buscar" placeholder="Buscar por nombre, teléfono o fecha"><div id="lista"></div>
+<h3>Paquetes, horarios y contenido</h3><form id="conf"></form></div></section><script src="admin.js"></script></html>
